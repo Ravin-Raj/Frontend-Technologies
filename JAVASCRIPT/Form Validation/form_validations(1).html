@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Valitation</title>
+</head>
+<body>
+    <form>
+        <label for="user">User Name: </label>
+        <input type="text" id="user" name="user"><br><br>
+        <button type="submit">Submit</button>
+    </form>
+    <script>
+        const f = document.querySelector('form');
+        f.addEventListener('submit', (event) => {
+            event.preventDefault();
+            let un = document.getElementById('user').value.trim();
+            if(un==="") {
+                alert("User Name cannot be empty!");
+            } else {
+                alert(`User Name: ${un}`);
+            }
+        })
+    </script>
+</body>
+</html>

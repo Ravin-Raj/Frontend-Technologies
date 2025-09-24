@@ -1,0 +1,15 @@
+.container {
+    height: 200px;
+    width: 200px;
+    display: flex;
+    border: 2px solid rgb(7, 79, 195);
+    background-color: rgb(20, 160, 220);
+    justify-content: center;
+    align-items: center;
+    font-size: 18px;
+    margin: 100px;
+}
+
+.container:hover {
+    transform: rotate(50deg);
+}

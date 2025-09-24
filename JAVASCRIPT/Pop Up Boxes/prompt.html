@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Sum in Prompt</title>
+</head>
+<body>
+    <script>
+        let a = prompt("Value of a:");
+        let b = prompt("Value of b:");
+
+        if (a !== null && b !== null && !isNaN(a) && !isNaN(b)) {
+            let sum = Number(a) + Number(b);
+            alert("Sum is: " + sum);
+        } else {
+            alert("Please enter valid numeric values for both a and b!");
+        }
+    </script>
+</body>
+</html>

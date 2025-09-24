@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Selector</title>
+    <link rel="stylesheet" href="/CSS/selector.css">
+</head>
+<body>
+    <h3>User Registration</h3>
+    <form>
+        <fieldset>
+            <legend>Personal Information</legend>
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required><br><br>
+
+            <label for="dateofbirth">DoB:</label>
+            <input type="date" id="dateofbirth" name="dateofbirth" required><br><br>
+            
+            <label for="gender">Gender:</label>
+            <label>
+                <input type="radio" name="gender" class="male" >Male
+            </label>
+            <label>
+                <input type="radio" name="gender" class="female">Female
+            </label>
+            <label>
+                <input type="radio" name="gender" class="others">Others
+            </label><br><br>
+
+            <label for="qualification">Qualification:</label>
+            <select id="qualification" class="qualification" required> 
+                <option value="select" class="qualification">--select--</option>
+                <option value="high school" class="qualification">High School</option>
+                <option value="diploma" class="qualification">Diploma</option>
+                <option value="bachelor's" class="qualification">Bachelor's</option>
+                <option value="master's" class="qualification">Master's</option>
+                <option value="phd" class="qualification">PhD</option>
+            </select><br><br>
+
+            <label for="username">Username:</label>
+            <input type="text" id="username" name="username" required><br><br>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required><br><br>
+
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password" required><br>
+        </fieldset>
+        
+        <fieldset>
+            <legend>Available Courses</legend>
+            <label>Course:</label><br><br>
+            <label class="option">
+                <input type="checkbox" name="option 1" value="option 1">Frontend Technologies
+            </label>
+            <label class="option">
+                <input type="checkbox" name="option 2" value="option 2">Backend Technologies
+            </label>
+            <label class="option">
+                <input type="checkbox" name="option 3" value="option 3">Fullstack Technologies
+            </label>
+            <label class="option">
+                <input type="checkbox" name="option 4" value="option 4">Data Science
+            </label>
+            <label class="option">
+                <input type="checkbox" name="option 5" value="option 5">DevOps
+            </label>
+            <label class="option">
+                <input type="checkbox" name="option 6" value="option 6">Cloud Computing
+            </label>
+            <label class="option">
+                <input type="checkbox" name="option 7" value="option 7">AI/ML
+            </label>
+            <label class="option">
+                <input type="checkbox" name="option 8" value="option 8">Cyber Security
+            </label>
+            <label class="option">
+                <input type="checkbox" name="option 9" value="option 9">Blockchain
+            </label>
+            <label class="option">
+                <input type="checkbox" name="option 10" value="option 10">IoT
+            </label>
+        </fieldset>
+        
+        <fieldset>
+            <legend>Other Details</legend>
+            <label for="url">URL:</label>
+            <input type="url" id="url" name="url" required><br><br>
+
+            <label for="file">Resume Upload:</label>
+            <input type="file" id="file" name="file" accept=".jpg, .png, .pdf" required><br><br>
+
+            <label for="registertime">Register Time:</label>
+            <input type="time" id="registertime" name="registertime" required><br><br>
+
+            <label for="rating">Rating:</label>
+            <input type="range" id="rating" name="rating" min="0" max="10" value="0" required><br><br>
+
+            <label for="comments">Comments:</label>
+            <textarea name="comments" id="comments" placeholder="Enter Your Comments..." rows="3" cols="20"></textarea><br>
+        </fieldset>
+        
+        <input type="submit" value="Register">
+    </form>
+</body>
+</html>

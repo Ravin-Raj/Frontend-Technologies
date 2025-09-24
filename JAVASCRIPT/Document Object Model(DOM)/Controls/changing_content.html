@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document Object Model(DOM)</title>
+</head>
+<body>
+    <h1>Hello Everbody!...</h1>
+    <button onclick="click_it()">Click It</button>
+    <script>
+        function click_it() {
+            const h = document.getElementsByTagName("h1")[0];
+            h.textContent = "Everybody Welcome!...";
+            h.innerHTML = "<u>Welcome!...</u>";
+        }
+    </script>
+</body>
+</html>

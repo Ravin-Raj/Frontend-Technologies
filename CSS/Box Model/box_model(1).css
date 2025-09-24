@@ -1,0 +1,15 @@
+.outer_div {
+    width: 300px;
+    height: 150px;
+    border: 5px solid black;
+    padding: 20px;
+    margin: 30px;
+    background-color: lightblue;
+}
+
+.inner_div {
+    border: 3px solid red;
+    background-color: lightgreen;
+    text-align: center;
+    line-height: 145px; /* Vertically center the text */
+}

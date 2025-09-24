@@ -1,0 +1,52 @@
+/* ::before */
+
+.container1 p::before {
+    content: "Note: ";
+    font-weight: bold;
+    color: red;
+}
+
+/* ::after */
+
+.container1 p::after {
+    content: " [End of paragraph]";
+    font-style: italic;
+    color: blue;
+}
+
+/* ::first-line */
+
+.container2 p::first-line {
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+/* ::first-letter */
+
+.container2 p::first-letter {
+    font-size: 200%;
+    color: green;
+    float: left;
+    margin-right: 5px;
+}
+
+/* ::placeholder */
+
+input::placeholder {
+    color: gray;
+    font-style: italic;
+}
+
+/* ::selection */
+
+.container2 p::selection {
+    background: yellow;
+    color: black;
+}
+
+/* ::marker */
+
+li::marker {
+    color: orange;
+    font-size: 1.2em;
+}

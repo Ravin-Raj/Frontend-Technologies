@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document Object Model(DOM)</title>
+</head>
+<body>
+    <h1 id="title">Hi</h1>
+    <h1>Hello</h1>
+    <h1>Welcome</h1>
+    <h1 id="title">Greeting to All</h1>
+    <script>
+        const t = document.querySelectorAll("#title");
+        t.forEach((tt) => {
+            tt.innerHTML = "<u>Heyyy...</u>";
+        });
+
+        const h = document.querySelectorAll("h1");
+        h.forEach((hh) => {
+            hh.style.color = "red";
+        });
+    </script>
+</body>
+</html>

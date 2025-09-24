@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document Object Model(DOM)</title>
+</head>
+<body>
+    <h1>Hello Everyone</h1>
+    <h2>Welcome To KodNest</h2>
+    <h3>Hi!...</h3>
+
+    <h4>Hello</h4>
+    <h4>Everyone</h4>
+    <h4>Welcome</h4>
+
+    <button onclick="click_it()">Click</button>
+    <script>
+       function click_it(){
+            document.getElementsByTagName("h1")[0].style.backgroundColor = "yellow";
+            document.getElementsByTagName("h1")[0].style.color = "red";
+            document.getElementsByTagName("h2")[0].style.color = "brown";
+            document.getElementsByTagName("h2")[0].style.backgroundColor = "red";
+            document.getElementsByTagName("h3")[0].innerText = "Learning Code from KodNest";
+            document.getElementsByTagName("h3")[0].style.color = "yellow";
+            document.getElementsByTagName("h3")[0].style.backgroundColor = "orange";
+
+
+            const h = document.getElementsByTagName("h4");
+            for(let heading = 0; heading <= h.length; heading++) {
+                h[heading].style.color = "white";
+                h[heading].style.backgroundColor = "green";
+                h[0].textContent = "hi";
+                h[0].style.fontSize = "20px";
+            }
+        }
+    </script>
+</body>
+</html>

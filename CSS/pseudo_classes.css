@@ -1,0 +1,133 @@
+div {
+    margin: 10px;
+    padding: 10px;
+    border: 1px solid black;
+}
+
+.verified {
+    font-weight: bold;
+    background-color: green;
+    color: white;
+    padding: 2px 5px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* : hover */
+
+h3:hover {
+    color: orange;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover {
+    background-color: blue;
+    color: white;
+    cursor: pointer;
+}
+
+/* : focus */
+
+input[type="text"]:focus {
+    border: 2px solid green;
+    background-color: lightyellow;
+    outline: none;
+}
+
+input[type="email"]:focus {
+    border: 2px solid green;
+    background-color: lightyellow;
+    outline: none;
+}
+
+input[type="password"]:focus {
+    border: 2px solid green;
+    background-color: lightyellow;
+    outline: none;
+}
+
+/* : active */
+
+a:active {
+    color: red;
+    text-decoration: underline;
+}
+
+/* : visited */
+
+a:visited {
+    color: yellowgreen;
+}
+
+/* :nth-child(n) */
+
+table {
+    width: 30%;
+    height: 300px;
+    border-collapse: collapse;
+    text-align: center;
+    margin-top: 10px;
+}
+
+tr:nth-child(even) {
+    background-color: lightgray;
+}
+
+/* : first-child */
+
+.container1 tr:first-child {
+    border: 2px solid black;
+    padding: 10px;
+    background-color: lightblue;
+    margin-bottom: 10px;
+}
+
+/* : last-child */
+
+.container1 tr:last-child {
+    border: 2px solid black;
+    padding: 10px;
+    background-color: lightgreen;
+    margin-top: 10px;
+}
+
+/* : only-child */
+
+.about-me p:only-child {
+    font-size: 18px;
+    font-weight: bold;
+    color: purple;
+}
+
+/* : checked */
+
+input[type="checkbox"]:checked + .verified {
+    background-color: darkgreen;
+    color: white;
+    border: 2px solid black;
+    padding: 3px 6px;
+}
+
+/* : disabled */
+
+input:disabled {
+    background-color: lightgray;
+    color: darkgray;
+    border: 1px solid gray;
+    cursor: not-allowed;
+}
+
+/* : enabled */
+
+input:enabled {
+    background-color: white;
+    color: black;
+    border: 1px solid black;
+    cursor: text;
+}
+
+/* : not (selector) */
+
+p:not(.react-js) {
+    color: gray;
+}

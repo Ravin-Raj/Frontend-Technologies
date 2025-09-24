@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Confirm Popup</title>
+</head>
+<body>
+    <h2>Confirm Popup Example</h2>
+    <p id="result"></p>
+
+    <script>
+    let result = confirm("Are you sure?");
+    
+    let output = document.getElementById("result");
+
+    if (result) {
+        output.innerText = "User clicked OK.";
+    } else {
+        output.innerText = "User clicked Cancel.";
+    }
+</script>
+</body>
+</html>

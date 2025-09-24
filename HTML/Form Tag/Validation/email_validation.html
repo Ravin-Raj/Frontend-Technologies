@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Email Validation</title>
+</head>
+<body>
+    <form>
+        <label for="name">Name :</label>
+        <input type="text" id="name" name="name" pattern="^[A-Za-z]{0,49}$" title="Name should only contain letters and must be 1-50 characters long." required><br><br>
+        <label for="email">Email :</label>
+        <input type="email" id="email" name="email" pattern="^[a-zA-ZO-9._ %+-]+@[a-zA-ZO-9.-]+\.[a-zA-Z]{2,}$" title="Please enter a valid email address." required><br><br>
+        <input type="submit" value="Submit">
+    </form>
+</body>
+</html>

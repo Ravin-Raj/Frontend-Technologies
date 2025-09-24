@@ -1,0 +1,26 @@
+.container1 {
+    width: 300px;
+    height: 150px;
+    border: 5px solid black;
+    padding: 20px;
+    margin: 30px;
+    background-color: lightblue;
+}
+
+.container2 {
+    width: 200px;
+    height: 100px;
+    border: 10px double red;
+    padding: 115px 210px 30px 100px;
+    margin: 25px;
+    background-color: lightgreen;
+}
+
+.container3 {
+    width: 250px;
+    height: 120px;
+    border: 8px dashed purple;
+    padding-top: 100px;
+    margin-top: 20px 10px 30px 40px;
+    background-color: lightcoral;
+}

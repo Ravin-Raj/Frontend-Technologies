@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document Object Model(DOM)</title>
+</head>
+<body>
+    <input type="text" id="fff"><br><br>
+    <ul id="fruit"></ul>
+    <button onclick="submit()">Submit</button>
+    <script>
+        function submit() {
+            const ffff = document.getElementById('fff').value.trim();
+            const f = document.querySelector('#fruit');
+            const newList = document.createElement('li');
+            newList.textContent = ffff;
+
+            f.appendChild(newList);
+
+            ffff.textContent = "";
+
+            // const ff = f.querySelector('li');
+            // f.removeChild(ff);
+        }
+    </script>
+</body>
+</html>

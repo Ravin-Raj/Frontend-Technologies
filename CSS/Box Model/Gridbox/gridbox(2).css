@@ -1,0 +1,22 @@
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid;
+    border-radius: 4px;
+    background-color: lightgray;
+    color: darkblue;
+    font-size: 20px;
+}
+
+.main-container {
+    display: grid;
+    grid-template-columns: 5fr 1fr 3fr 2fr;
+    grid-template-rows: 1fr 2fr 7fr;
+    gap: 10px;
+    padding: 20px;
+    height: 60vh;
+    border: 2px solid;
+    background-color: lightyellow;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+}

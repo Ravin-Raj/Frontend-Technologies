@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document Object Model(DOM)</title>
+</head>
+<body>
+
+    <h4 class="h1">Hello</h4>
+    <h4 class="h1">Everyone</h4>
+    <h4 class="h1">Welcome</h4>
+
+    <button onclick="click_it()">Click</button>
+    <script>
+       function click_it(){
+        const d = document.getElementsByClassName('h1');
+
+        for(let heading = 0; heading <= d.length; heading++) {
+            d[heading].style.backgroundColor = "blue";
+        }
+       }
+    </script>
+</body>
+</html>

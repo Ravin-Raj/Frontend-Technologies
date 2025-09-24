@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="h"></h1>
+    <button id="inc">Increment</button>
+    <button id="dec">Decrement</button>
+    <button id="reset">Reset</button>
+
+    <script>
+        const h = document.getElementById('h');
+        const inc = document.getElementById('inc');
+        const dec = document.getElementById('dec');
+        const reset = document.getElementById('reset');
+
+        let count = 0;
+
+        inc.addEventListener('click', () => {
+            count++;
+            h.textContent = count;
+        });
+
+        dec.addEventListener('click', () => {
+            count--;
+            h.textContent = count;
+        });
+
+        reset.addEventListener('click', () => {
+            count = 0;
+            h.textContent = count;
+        });
+
+    </script>
+</body>
+</html>

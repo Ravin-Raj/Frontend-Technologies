@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document Object Model(DOM)</title>
+</head>
+<body>
+    <h1 name="title">Hello Everyone</h1>
+    <h2 name="title">Welcome To KodNest</h2>
+    <h3 name="title">Hi!...</h3>
+
+    <h4 name="title">Hello</h4>
+    <h4 name="title">Everyone</h4>
+    <h4 name="title">Welcome</h4>
+
+    <button onclick="click_it()">Click</button>
+    <script>
+       function click_it(){
+            const t = document.getElementsByName('title');
+            t.forEach((tt) => {
+                tt.style.alignItems = "center";
+                tt.style.color = "violet";
+            });
+        }
+    </script>
+</body>
+</html>

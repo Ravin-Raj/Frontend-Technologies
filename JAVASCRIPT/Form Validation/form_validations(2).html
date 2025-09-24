@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Valitation</title>
+</head>
+<body>
+    <form>
+        <label for="user">User Name: </label>
+        <input type="text" id="user" name="user">
+        <p style="color: red;" id="error"></p><br><br>
+        <button type="submit">Submit</button>
+    </form>
+    <script>
+        const f = document.querySelector('form');
+        f.addEventListener('submit', (event) => {
+            event.preventDefault();
+            let un = document.getElementById('user').value.trim();
+            let unregex = /^[A-Za-z]+$/
+            if(un==="") {
+                document.getElementById('error').innerText = "Username cannot be empty!";
+            } else if(un.length <= 2) {
+                alert(`Username must contain more than 2 digit`);
+            } else if(un.length >= 20) {
+                alert(`Username must contain less than 20 digit`);
+            } else if(!unregex.test(un)) {
+                alert(`Username must contain only this pattern "A-Za-z"`);
+            } else {
+                alert(`User Name: ${un}`);
+            }
+        });
+    </script>
+</body>
+</html>

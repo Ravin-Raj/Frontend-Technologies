@@ -1,0 +1,14 @@
+@keyframes move {
+    0% {
+        transform: translateX(100%);
+    }
+    100% {
+        transform: translateX(0%);
+    }
+}
+
+.move {
+    animation-name: move;
+    animation-duration: 5s;
+    animation-iteration-count: infinite;
+}

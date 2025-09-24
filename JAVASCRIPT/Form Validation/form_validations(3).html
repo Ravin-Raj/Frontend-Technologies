@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Valitation</title>
+</head>
+<body>
+    <form>
+        <label for="user">Password: </label>
+        <input type="text" id="password" name="password"><br><br>
+        <button type="submit">Submit</button>
+    </form>
+    <script>
+        const f = document.querySelector('form');
+        f.addEventListener('submit', (event) => {
+            event.preventDefault();
+            let un = document.getElementById('password').value.trim();
+
+            let unregex = /^(?=.*[A-Z])(?=.*[a-z])(?=.*\d)(?=.*[!@#$%&*])[A-Za-z\d!@#$%&*]{8,}$/
+            
+            if(!unregex.test(un)) {
+                alert(`Password must be contain at least 8 Character there shoule be an One Uppercase One Lowercase One Digit and Special Character (!@#$%&*)`);
+            } else {
+                alert(`Password Valid`);
+            }
+        });
+    </script>
+</body>
+</html>
